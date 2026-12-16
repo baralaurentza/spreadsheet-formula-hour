@@ -12,3 +12,4 @@ Traps: dates stored as text never match (retype as real dates); B must spell Sal
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(TEXT)
+# Revision: whole-column ranges keep new rows included automatically.
